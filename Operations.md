@@ -1,5 +1,3 @@
-# Operations
-
 [Home](Home.md) · Canonical references: [OPERATIONS.md](https://github.com/spizeck/saba-water-delivery/blob/main/docs/OPERATIONS.md), [INCIDENT_RECOVERY.md](https://github.com/spizeck/saba-water-delivery/blob/main/docs/INCIDENT_RECOVERY.md), [DEPLOYMENT.md](https://github.com/spizeck/saba-water-delivery/blob/main/docs/DEPLOYMENT.md)
 
 ## A normal day
