@@ -12,16 +12,16 @@ Use the [pilot application](https://saba-water-delivery.vercel.app). Residents a
 
 | Your task                                                   | Start here                                                        |
 | ----------------------------------------------------------- | ----------------------------------------------------------------- |
-| Request water or review a delivery as a resident            | [Resident Workflow](Resident-Workflow.md)                         |
-| Manage requests, assignments, runs, and disputes            | [Dispatcher Guide](Dispatcher-Guide.md)                           |
-| Receive offers, collect water, and record delivery          | [Driver Guide](Driver-Guide.md)                                   |
-| Manage users, roles, and the Driver Registry                | [Administrator Guide](Administrator-Guide.md)                     |
-| Monitor the day or report an operational problem            | [Operations](Operations.md)                                       |
-| Prepare government ownership and acceptance                 | [Production Handover](Production-Handover.md)                     |
-| Understand recovery after data loss                         | [Disaster Recovery](Disaster-Recovery.md)                         |
-| Understand statuses, fairness, and delivery accountability  | [System Concepts](System-Concepts.md)                             |
-| Check which communications and login services are available | [Integrations](Integrations.md)                                   |
-| Understand current gaps and future work                     | [Known Limitations and Roadmap](Known-Limitations-and-Roadmap.md) |
+| Request water or review a delivery as a resident            | [Resident Workflow](Resident-Workflow)                         |
+| Manage requests, assignments, runs, and disputes            | [Dispatcher Guide](Dispatcher-Guide)                           |
+| Receive offers, collect water, and record delivery          | [Driver Guide](Driver-Guide)                                   |
+| Manage users, roles, and the Driver Registry                | [Administrator Guide](Administrator-Guide)                     |
+| Monitor the day or report an operational problem            | [Operations](Operations)                                       |
+| Prepare government ownership and acceptance                 | [Production Handover](Production-Handover)                     |
+| Understand recovery after data loss                         | [Disaster Recovery](Disaster-Recovery)                         |
+| Understand statuses, fairness, and delivery accountability  | [System Concepts](System-Concepts)                             |
+| Check which communications and login services are available | [Integrations](Integrations)                                   |
+| Understand current gaps and future work                     | [Known Limitations and Roadmap](Known-Limitations-and-Roadmap) |
 
 Residents manage their own requests. Drivers handle physical deliveries. Dispatchers coordinate operations. Administrators also manage access and settings. Viewers have read-only oversight with limited personal information. One account can hold several roles; the portal switcher opens the views that account is authorized to use.
 
