@@ -1,5 +1,3 @@
-# Dispatcher Guide
-
 [Home](Home.md) · Screen instructions: [canonical Dispatcher Guide](https://github.com/spizeck/saba-water-delivery/blob/main/docs/DISPATCHER_GUIDE.md) · Rules: [PRODUCT.md](https://github.com/spizeck/saba-water-delivery/blob/main/PRODUCT.md)
 
 ## Monitor and prioritize
