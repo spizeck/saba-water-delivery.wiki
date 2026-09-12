@@ -1,5 +1,3 @@
-# Integrations
-
 [Home](Home.md) · Technical reference: [INTEGRATIONS.md](https://github.com/spizeck/saba-water-delivery/blob/main/docs/INTEGRATIONS.md) · Setup: [DEPLOYMENT.md](https://github.com/spizeck/saba-water-delivery/blob/main/docs/DEPLOYMENT.md)
 
 Status reviewed against repository code/docs, ownership issues, and the project owner's WhatsApp clarification on 12 September 2026. Implemented support is different from verified production activation. This review did not inspect private provider consoles or credentials.
