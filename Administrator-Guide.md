@@ -1,5 +1,3 @@
-# Administrator Guide
-
 [Home](Home.md) · Detailed procedures: [canonical Administrator Guide](https://github.com/spizeck/saba-water-delivery/blob/main/docs/ADMIN_GUIDE.md)
 
 ## Accounts and roles
