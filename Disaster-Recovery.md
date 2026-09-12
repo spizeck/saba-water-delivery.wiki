@@ -1,5 +1,3 @@
-# Disaster Recovery
-
 [Home](Home.md) · Exact procedures: [DISASTER_RECOVERY.md](https://github.com/spizeck/saba-water-delivery/blob/main/docs/DISASTER_RECOVERY.md)
 
 An operational incident concerns keeping deliveries moving while the service or a dependency is unavailable. Disaster recovery concerns restoring lost, deleted, corrupted, or inaccessible data and the systems needed to use it. An outage alone does not mean the database needs restoring. Start with [INCIDENT_RECOVERY.md](https://github.com/spizeck/saba-water-delivery/blob/main/docs/INCIDENT_RECOVERY.md); involve technical support if data damage is suspected.
