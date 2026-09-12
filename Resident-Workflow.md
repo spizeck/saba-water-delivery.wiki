@@ -1,5 +1,3 @@
-# Resident Workflow
-
 [Home](Home.md) · Canonical rules: [PRODUCT.md](https://github.com/spizeck/saba-water-delivery/blob/main/PRODUCT.md)
 
 ## Request water
