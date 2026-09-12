@@ -1,5 +1,3 @@
-# Production Handover
-
 [Home](Home.md) · [Government Production Readiness milestone](https://github.com/spizeck/saba-water-delivery/milestone/1)
 
 The milestone moves the service from a developer-owned technical pilot to operation that Public Entity Saba can administer and recover independently. A working application is one part of that outcome. Account control, credentials, recovery, monitoring, and demonstrated staff capability must also be established.
