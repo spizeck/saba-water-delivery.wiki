@@ -1,5 +1,3 @@
-# Known Limitations and Roadmap
-
 [Home](Home.md) · [Government Production Readiness](https://github.com/spizeck/saba-water-delivery/milestone/1)
 
 This is a review snapshot dated 12 September 2026. The issues listed below were open when reviewed. They describe work to do, not delivered features or deadlines; follow each issue for current decisions and completion evidence.
