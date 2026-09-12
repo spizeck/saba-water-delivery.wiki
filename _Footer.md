@@ -1,5 +1,3 @@
----
-
 **Saba Water Delivery**  
 A water delivery service application for Public Entity Saba.
 
