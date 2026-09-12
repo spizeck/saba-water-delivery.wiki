@@ -1,5 +1,3 @@
-# Driver Guide
-
 [Home](Home.md) · Screen instructions: [canonical Driver Guide](https://github.com/spizeck/saba-water-delivery/blob/main/docs/DRIVER_GUIDE.md)
 
 ## Become available
