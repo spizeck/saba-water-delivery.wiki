@@ -1,5 +1,3 @@
-# System Concepts
-
 [Home](Home.md) · Canonical business rules: [PRODUCT.md](https://github.com/spizeck/saba-water-delivery/blob/main/PRODUCT.md) · Architectural reasoning: [accepted ADRs](https://github.com/spizeck/saba-water-delivery/blob/main/docs/adr/README.md)
 
 ## One request, one delivery review
